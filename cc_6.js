@@ -23,3 +23,10 @@ class Manager extends Employee {
         return `${this.name} manages ${this.teamSize} people in the ${this.department} department.`;
     }
 }
+
+//Step 4
+const e1 = new Employee("Jillian", "HR");
+const e2 = new Employee("Edward", "Engineering");
+const e3 = new Employee("Daniel", "Customer Service")
+const m1 = new Manager("Andrew", "Billing", 8);
+const m2 = new Manager("Peter", "Insurance", 5)
