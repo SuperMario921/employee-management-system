@@ -30,3 +30,18 @@ const e2 = new Employee("Edward", "Engineering");
 const e3 = new Employee("Daniel", "Customer Service")
 const m1 = new Manager("Andrew", "Billing", 8);
 const m2 = new Manager("Peter", "Insurance", 5)
+
+//Step 5
+class Company {
+    constructor() {
+        this.employees = [];
+    }
+
+    addEmployee(employee) {
+        this.employees.push(employee); 
+    }
+
+    listEmployees() {
+        this.employees.forEach(emp => console.log(emp.describe()));
+    }
+}
