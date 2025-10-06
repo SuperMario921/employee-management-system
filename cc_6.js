@@ -45,3 +45,13 @@ class Company {
         this.employees.forEach(emp => console.log(emp.describe()));
     }
 }
+
+//Step 6
+const marioshop = new Company();
+marioshop.addEmployee(e1);
+marioshop.addEmployee(e2);
+marioshop.addEmployee(e3);
+marioshop.addEmployee(m1);
+marioshop.addEmployee(m2);
+
+marioshop.listEmployees();
